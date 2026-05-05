@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:latest
+    image: postgres:18
     container_name: quiz-postgres
     restart: always
 
@@ -23,7 +23,7 @@ services:
 
     volumes:
       # Persistent database storage
-      - postgres_quiz_data:/var/lib/postgresql/data
+      - postgres_quiz_data:/var/lib/postgresql
 
       # Init scripts (read-only mount)
       - ./init:/docker-entrypoint-initdb.d:ro

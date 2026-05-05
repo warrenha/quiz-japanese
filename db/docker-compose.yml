@@ -23,10 +23,10 @@ services:
 
     volumes:
       # Persistent database storage
-      - postgres_data:/var/lib/postgresql/data
+      - postgres_quiz_data:/var/lib/postgresql/data
 
       # Init scripts (read-only mount)
       - ./init:/docker-entrypoint-initdb.d:ro
 
 volumes:
-  postgres_data:
+  postgres_quiz_data:
